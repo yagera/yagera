@@ -4,12 +4,14 @@
   <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXN3dDM0ampzOHE0azA0ZnVuNGI5Nm1zbDh5d2xidDJhanViMHFwaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RbDKaczqWovIugyJmW/giphy.gif" width="600" height="300" alt="AI GIF">
 </p>
 
-### My name is **German**, and I'm passionate about Machine Learning, particularly Natural Language Processing.
+### Hi, I'm **German** — a Machine Learning Engineer & AI Researcher
 
-- 🔭 I’m currently working on: [building my own transformer for Russian-to-English translation](https://github.com/yagera/Transformer)
-- 🌱 I’m currently learning: advanced NLP models and their optimization methods
-- 👯 I’m looking to collaborate on: open-source NLP projects
-- 📫 How to reach me: yageraaa@gmail.com
+I work at the intersection of **machine learning, research, and engineering**, exploring how AI can understand language, speech, and visual information.
+
+- 🔭 I’m currently exploring: **speech technologies, multimodal AI, and intelligent developer tools**
+- 🌱 I’m learning more about: **deep learning, model adaptation, and efficient AI systems**
+- 👯 I’m interested in collaborating on: **open-source AI and machine learning research**
+- 📫 How to reach me: [yageraaa@gmail.com](mailto:yageraaa@gmail.com)
 
 ---
 
@@ -48,6 +50,11 @@
 
 ## 🏆 GitHub Trophies:
 
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=yagera&theme=dark_lover&no-frame=true&row=1&column=6" alt="Трофеи GitHub" />
-</p>
+<div align="center">
+  <h3>🔥 My GitHub Streak</h3>
+
+  <img
+    src="https://streak-stats.demolab.com/?user=yagera&theme=github-dark-blue&hide_border=true"
+    alt="German's GitHub contribution streak"
+  />
+</div>
