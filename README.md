@@ -1,4 +1,4 @@
-# Yo! 👋 ![Profile Views](https://komarev.com/ghpvc/?username=yagera&style=flat-square&color=blue)
+# Yo! 👋 ![Profile Views](https://komarev.com/ghpvc/?username=yageraaa&style=flat-square&color=blue)
 
 <p align="center">
   <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXN3dDM0ampzOHE0azA0ZnVuNGI5Nm1zbDh5d2xidDJhanViMHFwaiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/RbDKaczqWovIugyJmW/giphy.gif" width="600" height="300" alt="AI GIF">
@@ -21,7 +21,7 @@ I work at the intersection of **machine learning, research, and engineering**, e
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
   <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
@@ -65,10 +65,20 @@ I work at the intersection of **machine learning, research, and engineering**, e
 ---
 
 <div align="center">
-  <h3>🔥 My GitHub Streak</h3>
+  <h3>🕹️ My Contribution Game</h3>
 
-  <img
-    src="https://streak-stats.demolab.com/?user=yagera&theme=github-dark-blue&hide_border=true"
-    alt="German's GitHub contribution streak"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/yagera/yagera/output/pacman-contribution-graph-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/yagera/yagera/output/pacman-contribution-graph.svg"
+    />
+    <img
+      alt="Pac-Man eating my GitHub contribution graph"
+      src="https://raw.githubusercontent.com/yagera/yagera/output/pacman-contribution-graph.svg"
+    />
+  </picture>
 </div>
