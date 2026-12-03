@@ -53,7 +53,7 @@ I work at the intersection of **machine learning, research, and engineering**, e
 ---
 
 <div align="center">
-  <h3>🔥 My Stats</h3>
+  <h3>My Stats</h3>
 
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yagera&theme=dark" alt="GitHub stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yagera&theme=dark" alt="Most used languages by commits" />
@@ -65,7 +65,7 @@ I work at the intersection of **machine learning, research, and engineering**, e
 ---
 
 <div align="center">
-  <h3>🕹️ My Contribution Game</h3>
+  <h3>Contribution Game</h3>
 
   <picture>
     <source
