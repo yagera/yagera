@@ -15,11 +15,11 @@ I work at the intersection of **machine learning, research, and engineering**, e
 
 ---
 
-### 🛠️ Technologies and Tools
+<h3 align="center">🛠️ Technologies and Tools</h3>
 
-**Languages & data**
+<p align="center"><strong>Languages &amp; data</strong></p>
 
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" alt="SQL" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
@@ -28,9 +28,9 @@ I work at the intersection of **machine learning, research, and engineering**, e
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
 </p>
 
-**Machine learning & deep learning**
+<p align="center"><strong>Machine learning &amp; deep learning</strong></p>
 
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
@@ -38,9 +38,9 @@ I work at the intersection of **machine learning, research, and engineering**, e
   <img src="https://img.shields.io/badge/PEFT%20%2F%20LoRA-8A2BE2?style=flat-square" alt="PEFT and LoRA" />
 </p>
 
-**Engineering & experimentation**
+<p align="center"><strong>Engineering &amp; experimentation</strong></p>
 
-<p align="left">
+<p align="center">
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
@@ -53,7 +53,7 @@ I work at the intersection of **machine learning, research, and engineering**, e
 ---
 
 <div align="center">
-  <h3>My Stats</h3>
+  <h3>🔥 My Stats</h3>
 
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yagera&theme=dark" alt="GitHub stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=yagera&theme=dark" alt="Most used languages by commits" />
@@ -65,7 +65,7 @@ I work at the intersection of **machine learning, research, and engineering**, e
 ---
 
 <div align="center">
-  <h3>Contribution Game</h3>
+  <h3>🕹️ Contribution Game</h3>
 
   <picture>
     <source
